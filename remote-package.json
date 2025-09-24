@@ -1,0 +1,32 @@
+{
+  "name": "vibe-coders-social-mcp",
+  "version": "1.0.0",
+  "description": "AI-driven social media management MCP server for Vibe Coders",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "social-media",
+    "ai",
+    "gemini",
+    "automation"
+  ],
+  "author": "Vibe Coders Team",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
